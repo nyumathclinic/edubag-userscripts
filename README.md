@@ -17,6 +17,7 @@ Tampermonkey userscripts for the web tools a course runs on. *edubag* is short f
 ### [Brightspace](brightspace/README.md)
 
 - [**Enter Grades Helpers**](brightspace/README.md#enter-grades-helpers) (`brightspace/enter-grades.user.js`): on a grade item's Enter Grades page, set blank grades to zero with a comment, and give kudos to students at full marks.
+- [**Pre-Survey Grader**](brightspace/README.md#pre-survey-grader) (`brightspace/quiz-presurvey.user.js`): on a quiz's Grade page, give every attempt full points and a standard comment on one open-ended question, then publish to all users.
 
 ### [Starfish](starfish/README.md)
 
